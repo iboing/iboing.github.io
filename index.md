@@ -33,6 +33,7 @@ My research aims to develop intelligent systems that can continuously learn and 
 - **[2026/12]** Three papers accepted by ICLR 2027.
 - **[2026/10]** Three papers accepted by IEEE TPAMI. One paper accepted by EMNLP 2026. Invited to serve as Senior Area Chair (SAC) of ICML 2027.
 - **[2026/09]** I joined SJTU as an Associate Professor.
+- **[2026/06]** Invited to serve as Action Editor of Transactions on Machine Learning Research (TMLR).
 - **[2026/05]** One paper accepted by ICML 2026; Two papers accepted by ACL 2026.
 - **[2026/01]** Three papers accepted by ICLR 2026. One paper accepted by SCIENCE CHINA Information Sciences.
 - **[2025/11]** Recognized as Top-10% Area Chair for NeurIPS 2025. Invited to serve as Area Chair for ICML 2026 and ACL ARR.
@@ -578,13 +579,13 @@ My research aims to develop intelligent systems that can continuously learn and 
 
 ## Services
 
-[Reviewer for Journals]
+[Editor for Journals]
 
-- Proceedings of the National Academy of Sciences of the United States of America (PNAS)
-- IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI);
-- International Journal of Computer Vision (IJCV);
-- IEEE Transactions on Neural Networks and Learning Systems (TNNLS);
-- IEEE Transactions on Image Processing (TIP);
+- Transactions on Machine Learning Research (TMLR)
+
+[Senior Area Chair for Conferences]
+
+- International Conference on Machine Learning (ICML), 2027
 
 [Area Chair for Conferences]
 
@@ -593,6 +594,14 @@ My research aims to develop intelligent systems that can continuously learn and 
 - International Conference on Learning Representations (ICLR), 2026/2025/2024
 - International Conference on Artificial Neural Networks (ICANN), 2025/2024
 - Association for the Advancement of Artificial Intelligence (AAAI), 2022
+
+[Reviewer for Journals]
+
+- Proceedings of the National Academy of Sciences of the United States of America (PNAS)
+- IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI);
+- International Journal of Computer Vision (IJCV);
+- IEEE Transactions on Neural Networks and Learning Systems (TNNLS);
+- IEEE Transactions on Image Processing (TIP);
 
 [Reviewer for Conferences]
 
