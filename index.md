@@ -30,6 +30,7 @@ My research aims to develop intelligent systems that can continuously learn and 
 
 <!-- <i class="fas fa-exclamation-triangle fa-fw mr-2" style="display:inline;color:red"></i>  -->
 
+- **[2026/12]** Three papers accepted by ICLR 2027.
 - **[2026/10]** Three papers accepted by IEEE TPAMI. One paper accepted by EMNLP 2026. Invited to serve as Senior Area Chair (SAC) of ICML 2027.
 - **[2026/09]** I joined SJTU as an Associate Professor.
 - **[2026/05]** One paper accepted by ICML 2026; Two papers accepted by ACL 2026.
@@ -70,6 +71,27 @@ My research aims to develop intelligent systems that can continuously learn and 
 
 
 [Conference Papers]
+
+- **HyperRepair: Recovering Forgotten General Capabilities of Fine-Tuned Language Models**
+  <br>
+  Junrong Tang, Jianghui Wang, Hao Kong, Yang Lin, **Yibo Yang#**
+  <br>
+  International Conference on Learning Representations, **ICLR 2027**
+  <br>
+
+- **GATEMEM: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents**
+  <br>
+  Zhe Ren, **Yibo Yang#**, Yimeng Chen, Zijun Zhao, Benshuo Fu, Zhihao Shu, Bingjie Zhang, Yangyang Xu, Dandan Guo#
+  <br>
+  International Conference on Learning Representations, **ICLR 2027**
+  <br>
+
+- **LeRF: Learning Reference Coordinate Frames for Perspective Taking Reasoning**
+  <br>
+  Bang Xiao, Wenqi Jia, Ozgur Kara, Tiancheng Shen, **Yibo Yang**, Bolin Lai, Junho Kim, James Matthew Rehg 
+  <br>
+  International Conference on Learning Representations, **ICLR 2027**
+  <br>
 
 - **Mitigating Model Merging Conflicts via Knowledge-Aware Task Vector Purification**
   <br>
