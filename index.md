@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I am an Associate Professor at the School of Artificial Intelligence, Shanghai Jiao Tong University. I received my Ph.D. from Peking University in 2021, under the supervision of Prof. Zhouchen Lin. Prior to joining SJTU, I conducted research at JD Explore Academy, KAUST, and the University of Oxford.
+I am an Associate Professor at the School of Artificial Intelligence, Shanghai Jiao Tong University. I received my Ph.D. from Peking University in 2021, under the supervision of Prof. Zhouchen Lin. 
 
 ## Research Interests
 
@@ -590,7 +590,7 @@ My research aims to develop intelligent systems that can continuously learn and 
 [Area Chair for Conferences]
 
 - International Conference on Machine Learning (ICML), 2026
-- Advances in Neural Information Processing Systems (NeurIPS), 2025/2024/2023
+- Advances in Neural Information Processing Systems (NeurIPS), 2026/2025/2024/2023
 - International Conference on Learning Representations (ICLR), 2026/2025/2024
 - International Conference on Artificial Neural Networks (ICANN), 2025/2024
 - Association for the Advancement of Artificial Intelligence (AAAI), 2022
